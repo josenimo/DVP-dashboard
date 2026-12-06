@@ -494,7 +494,7 @@
       <data key="d0">Coscia F</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">11</data>
+      <data key="d3">12</data>
       <data key="d4">Germany</data>
       <data key="d5">Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC)</data>
       <data key="d6">0</data>
@@ -517,6 +517,16 @@
       <data key="d3">1</data>
       <data key="d4">Unknown</data>
       <data key="d5">Unknown</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="Das R">
+      <data key="d0">Das R</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Germany</data>
+      <data key="d5">Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC)</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -2694,7 +2704,7 @@
       <data key="d0">Qin D</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">3</data>
       <data key="d4">Germany</data>
       <data key="d5">Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC)</data>
       <data key="d6">0</data>
@@ -2787,6 +2797,16 @@
       <data key="d3">2</data>
       <data key="d4">Germany</data>
       <data key="d5">Technical University of Munich</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="Riecken K">
+      <data key="d0">Riecken K</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Germany</data>
+      <data key="d5">Research Department Cell and Gene Therapy</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -2934,7 +2954,7 @@
       <data key="d0">Schallenberg S</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">3</data>
+      <data key="d3">4</data>
       <data key="d4">Germany</data>
       <data key="d5">Partner Site Berlin</data>
       <data key="d6">0</data>
@@ -3457,6 +3477,16 @@
       <data key="d3">1</data>
       <data key="d4">Denmark</data>
       <data key="d5">Centre for Liver Research</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="Tinhofer I">
+      <data key="d0">Tinhofer I</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Germany</data>
+      <data key="d5">Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC)</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -4268,7 +4298,7 @@
       <data key="d4" />
       <data key="d5" />
       <data key="d6">2025</data>
-      <data key="d7">7</data>
+      <data key="d7">10</data>
     </node>
     <node id="42638396">
       <data key="d0">From Single Cells to Diagnosis: Proteomics Technologies in the Multi-Omics Landscape of Rare and Mitochondrial Diseases</data>
@@ -4570,6 +4600,16 @@
       <data key="d6">2025</data>
       <data key="d7">1</data>
     </node>
+    <node id="PPR1100736">
+      <data key="d0">Unravelling drug-resistant proteotypes through phenotype-resolved proteomics of single-cell derived colonies</data>
+      <data key="d1">Paper</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+      <data key="d4" />
+      <data key="d5" />
+      <data key="d6">2025</data>
+      <data key="d7">0</data>
+    </node>
     <node id="PPR669390">
       <data key="d0">SPARCS, a platform for genome-scale CRISPR screening for spatial cellular phenotypes</data>
       <data key="d1">Paper</data>
@@ -4772,6 +4812,9 @@
     <edge source="Coscia F" target="41044418">
       <data key="d8">Author-Paper</data>
     </edge>
+    <edge source="Coscia F" target="PPR1100736">
+      <data key="d8">Author-Paper</data>
+    </edge>
     <edge source="Coscia F" target="41233595">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -4779,6 +4822,9 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Daniel M" target="PPR1376963">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="Das R" target="PPR1100736">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Davies C" target="PPR1376963">
@@ -5729,6 +5775,9 @@
     <edge source="Qin D" target="38513891">
       <data key="d8">Author-Paper</data>
     </edge>
+    <edge source="Qin D" target="PPR1100736">
+      <data key="d8">Author-Paper</data>
+    </edge>
     <edge source="Rahbek-Gjerdrum LM" target="37683827">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -5760,6 +5809,9 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Richter S" target="37602975">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="Riecken K" target="PPR1100736">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Rinschen M" target="PPR1313175">
@@ -5853,6 +5905,9 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Schallenberg S" target="41418981">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="Schallenberg S" target="PPR1100736">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Schanda S" target="PPR1281006">
@@ -6096,6 +6151,9 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Thorhauge KH" target="40240610">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="Tinhofer I" target="PPR1100736">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Trinh M" target="42918851">

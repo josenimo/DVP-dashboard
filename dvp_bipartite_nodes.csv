@@ -47,9 +47,10 @@ Chelebian E,Chelebian E,Author,1,Denmark,Resolute Bio,,
 Chen J,Chen J,Author,1,Germany,ISAS,,
 Chevrier S,Chevrier S,Author,1,Unknown,Unknown,,
 Clement DL,Clement DL,Author,1,Denmark,University of Copenhagen,,
-Coscia F,Coscia F,Author,11,Germany,Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC),,
+Coscia F,Coscia F,Author,12,Germany,Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC),,
 Csikos D,Csikos D,Author,1,Denmark,Eötvös Loránd Research Network,,
 Daniel M,Daniel M,Author,1,Unknown,Unknown,,
+Das R,Das R,Author,1,Germany,Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC),,
 Davies C,Davies C,Author,1,Unknown,Unknown,,
 Debnath A,Debnath A,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Dechend R,Dechend R,Author,1,Germany,Germany; HELIOS Clinic,,
@@ -267,7 +268,7 @@ Porat-Shliom N,Porat-Shliom N,Author,1,United States,National Cancer Institute,,
 Post F,Post F,Author,3,Denmark,University of Copenhagen,,
 Prassler J,Prassler J,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Qian Z,Qian Z,Author,1,China,Nanjing Medical University,,
-Qin D,Qin D,Author,2,Germany,Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC),,
+Qin D,Qin D,Author,3,Germany,Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC),,
 Rahbek-Gjerdrum LM,Rahbek-Gjerdrum LM,Author,2,Denmark,Zealand University Hospital,,
 Rajasekhar P,Rajasekhar P,Author,1,Unknown,Unknown,,
 Rajewsky N,Rajewsky N,Author,1,Germany,corporate member of Freie Universität Berlin and Humboldt-Universität zu Berlin,,
@@ -277,6 +278,7 @@ Remmert K,Remmert K,Author,1,United States,National Cancer Institute,,
 Ressler M,Ressler M,Author,1,Austria,FH Joanneum University of Applied Sciences,,
 Restivo G,Restivo G,Author,1,Switzerland,University of Zurich,,
 Richter S,Richter S,Author,2,Germany,Technical University of Munich,,
+Riecken K,Riecken K,Author,1,Germany,Research Department Cell and Gene Therapy,,
 Rinschen M,Rinschen M,Author,1,Denmark,Aarhus University,,
 Rodriguez E,Rodriguez E,Author,4,Germany,Max Planck Institute of Biochemistry,,
 Rodriguez EH,Rodriguez EH,Author,2,Germany,Department of Proteomics and Signal Transduction; Max Planck Institute of Biochemistry,,
@@ -291,7 +293,7 @@ Saito Y,Saito Y,Author,1,Japan,Niigata University Graduate School of Medical and
 Santos A,Santos A,Author,1,Denmark,University of Copenhagen,,
 Sato T,Sato T,Author,1,Japan,Keio University School of Medicine,,
 Satoh TK,Satoh TK,Author,1,Germany,Ludwig Maximilian University (LMU) Munich,,
-Schallenberg S,Schallenberg S,Author,3,Germany,Partner Site Berlin,,
+Schallenberg S,Schallenberg S,Author,4,Germany,Partner Site Berlin,,
 Schanda S,Schanda S,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Schapiro D,Schapiro D,Author,1,Germany,University Hospital Heidelberg and Heidelberg University,,
 Schiller HB,Schiller HB,Author,1,Germany,Helmholtz Munich; Member of the German Center for Lung Research (DZL),,
@@ -344,6 +346,7 @@ Thielert M,Thielert M,Author,7,Germany,Max Planck Institute of Biochemistry,,
 Thiemann T,Thiemann T,Author,1,Germany,University Hospital Heidelberg,,
 Thomsen JH,Thomsen JH,Author,1,Denmark,Resolute Bio,,
 Thorhauge KH,Thorhauge KH,Author,1,Denmark,Centre for Liver Research,,
+Tinhofer I,Tinhofer I,Author,1,Germany,Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC),,
 Trinh M,Trinh M,Author,1,Germany,Max Delbrück Center for Molecular Medicine in the Helmholtz Association,,
 Tsui E,Tsui E,Author,1,Unknown,Unknown,,
 Ugur E,Ugur E,Author,2,Germany,Max Planck Institute of Biochemistry,,
@@ -424,7 +427,7 @@ von Scheidt M,von Scheidt M,Author,1,Germany,Max Planck Institute of Biochemistr
 41655216,Integrating Spatial Proteogenomics in Cancer Research,Paper,,,,2026,2
 41965357,Deep visual proteomics uncovers nociceptor diversity and pain targets,Paper,,,,2026,2
 40578359,Spatial proteo-transcriptomic profiling reveals the molecular landscape of borderline ovarian tumors and their invasive progression,Paper,,,,2025,25
-39910169,Deep visual proteomics reveals DNA replication stress as a hallmark of signet ring cell carcinoma,Paper,,,,2025,7
+39910169,Deep visual proteomics reveals DNA replication stress as a hallmark of signet ring cell carcinoma,Paper,,,,2025,10
 42638396,From Single Cells to Diagnosis: Proteomics Technologies in the Multi-Omics Landscape of Rare and Mitochondrial Diseases,Paper,,,,2026,1
 42427344,A guide to laser microdissection-based proteomics,Paper,,,,2026,0
 40027887,Toward spatial glycomics and glycoproteomics: Innovations and applications,Paper,,,,2025,19
@@ -455,4 +458,5 @@ PPR1068194,Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan me
 PPR866889,Deep Visual Proteomics Unveils Precision Medicine Insights in Composite Small Lymphocytic and Classical Hodgkin Lymphoma,Paper,,,,2024,1
 PPR1029109,nanoPhos enables ultra-sensitive and cell-type resolved spatial phosphoproteomics,Paper,,,,2025,6
 PPR1002479,A Morpho-Proteomic Atlas of Mitosis at Sub-Minute Resolution,Paper,,,,2025,1
+PPR1100736,Unravelling drug-resistant proteotypes through phenotype-resolved proteomics of single-cell derived colonies,Paper,,,,2025,0
 PPR669390,"SPARCS, a platform for genome-scale CRISPR screening for spatial cellular phenotypes",Paper,,,,2023,8

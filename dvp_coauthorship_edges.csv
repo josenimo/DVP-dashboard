@@ -476,7 +476,7 @@ Coscia F,Makhmut A,4
 Fritzsche S,Qin D,1
 Nimo J,Qin D,1
 König J,Qin D,1
-Coscia F,Qin D,2
+Coscia F,Qin D,3
 Fritzsche S,Nimo J,2
 Fritzsche S,König J,1
 Coscia F,Fritzsche S,5
@@ -1909,7 +1909,7 @@ Coscia F,Krisp C,1
 Fritzsche S,Schallenberg S,2
 Fritzsche S,Hornburg D,1
 Hornburg D,Schallenberg S,1
-Coscia F,Schallenberg S,2
+Coscia F,Schallenberg S,3
 Coscia F,Hornburg D,1
 Gasparello T,Pearson M,1
 Gasparello T,von Kriegsheim A,1
@@ -3284,6 +3284,19 @@ Murray PJ,Shulman Z,1
 Lindberg EL,Nordmann TM,1
 Lindberg EL,Mann M,1
 Lindberg EL,Murray PJ,1
+Das R,Qin D,1
+Qin D,Schallenberg S,1
+Qin D,Riecken K,1
+Qin D,Tinhofer I,1
+Das R,Schallenberg S,1
+Das R,Riecken K,1
+Das R,Tinhofer I,1
+Coscia F,Das R,1
+Riecken K,Schallenberg S,1
+Schallenberg S,Tinhofer I,1
+Riecken K,Tinhofer I,1
+Coscia F,Riecken K,1
+Coscia F,Tinhofer I,1
 Sjöstedt E,Weiss CAM,1
 Debnath A,Weiss CAM,1
 Diedrich L,Weiss CAM,1
