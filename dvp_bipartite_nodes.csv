@@ -2,6 +2,7 @@ Id,Label,Type,Publications,Country,Institution,Year,Citations
 Abe R,Abe R,Author,1,Japan,Niigata University Graduate School of Medical and Dental Sciences,,
 Adeshara T,Adeshara T,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Ahlborn LB,Ahlborn LB,Author,1,Denmark,Resolute Bio,,
+Alcazar I,Alcazar I,Author,2,United States,University of Chicago Medicine,,
 Ammar C,Ammar C,Author,2,Germany,Max Planck Institute of Biochemistry,,
 Amrute JM,Amrute JM,Author,1,United States,Washington University School of Medicine,,
 Anderton H,Anderton H,Author,1,Australia,Walter and Eliza Hall Institute of Medical Research,,
@@ -20,6 +21,7 @@ Bennett C,Bennett C,Author,1,Unknown,Unknown,,
 Bernard V,Bernard V,Author,1,Denmark,The University of Texas MD Anderson Cancer Center,,
 Bestak K,Bestak K,Author,1,Germany,University Hospital Heidelberg and Heidelberg University,,
 Bhat M,Bhat M,Author,1,Canada,University Health Network,,
+Bilecz A,Bilecz A,Author,2,United States,University of Chicago Medicine,,
 Bilecz AJ,Bilecz AJ,Author,1,United States,The University of Chicago,,
 Bjerregaard JK,Bjerregaard JK,Author,1,Denmark,Resolute Bio,,
 Björklund F,Björklund F,Author,1,United States,Stanford University,,
@@ -64,7 +66,7 @@ Dragomir MP,Dragomir MP,Author,1,Germany,Institute of Pathology,,
 Dransfeld U,Dransfeld U,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Drici L,Drici L,Author,1,Denmark,University of Copenhagen,,
 Dummer R,Dummer R,Author,1,Germany,Max Planck Institute of Biochemistry,,
-Duteil C,Duteil C,Author,1,Germany,Max Planck Institute of Biochemistry,,
+Duteil C,Duteil C,Author,2,Germany,Max Planck Institute of Biochemistry,,
 Dyring-Andersen B,Dyring-Andersen B,Author,1,Denmark,University of Copenhagen,,
 Eckert MA,Eckert MA,Author,1,United States,University of Chicago,,
 Egebjerg K,Egebjerg K,Author,1,Denmark,Resolute Bio,,
@@ -146,7 +148,7 @@ Joerg L,Joerg L,Author,1,Switzerland,University of Bern,,
 Johansson F,Johansson F,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Juneja S,Juneja S,Author,1,Unknown,Unknown,,
 Kabatnik S,Kabatnik S,Author,3,Denmark,University of Copenhagen,,
-Kainacher L,Kainacher L,Author,1,Germany,Max Planck Institute of Biochemistry,,
+Kainacher L,Kainacher L,Author,2,Germany,Max Planck Institute of Biochemistry,,
 Kaptás F,Kaptás F,Author,1,Denmark,Eötvös Loránd Research Network,,
 Kelliher L,Kelliher L,Author,1,United States,The University of Chicago,,
 Kenny HA,Kenny HA,Author,1,United States,The University of Chicago,,
@@ -176,13 +178,14 @@ Lashuel HA,Lashuel HA,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Lastra RR,Lastra RR,Author,1,United States,The University of Chicago,,
 Lavine KJ,Lavine KJ,Author,1,United States,Washington University School of Medicine,,
 Lebedev M,Lebedev M,Author,1,Germany,Max Planck Institute of Biochemistry,,
-Lengyel E,Lengyel E,Author,3,United States,The University of Chicago,,
+Lengyel E,Lengyel E,Author,4,United States,University of Chicago Medicine,,
 Leonhardt H,Leonhardt H,Author,1,Germany,Ludwig-Maximilians-Universität München,,
 Leuschner F,Leuschner F,Author,1,Germany,University Hospital Heidelberg,,
 Levesque MP,Levesque MP,Author,3,Switzerland,University of Zurich,,
 Lewin GR,Lewin GR,Author,1,Germany,Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC),,
 Li Y,Li Y,Author,1,United States,The University of Chicago,,
-Lindberg EL,Lindberg EL,Author,1,Germany,Max Planck Institute of Biochemistry,,
+Lindberg E,Lindberg E,Author,1,Germany,LMU University Hospital,,
+Lindberg EL,Lindberg EL,Author,1,Germany,LMU University Hospital,,
 Lindskog C,Lindskog C,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Liu L,Liu L,Author,1,China,Jiangnan University,,
 Low TY,Low TY,Author,1,China,Sunway University,,
@@ -191,7 +194,7 @@ Lundberg E,Lundberg E,Author,4,United States,Stanford University,,
 Luo W,Luo W,Author,1,Germany,Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC),,
 Lõhmussaar K,Lõhmussaar K,Author,1,Denmark,University of Copenhagen,,
 MacDonald PE,MacDonald PE,Author,1,Canada,University of Alberta,,
-Madden K,Madden K,Author,2,Germany,Max Planck Institute of Biochemistry,,
+Madden K,Madden K,Author,3,Germany,Max Planck Institute of Biochemistry,,
 Madden KG,Madden KG,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Madsen GI,Madsen GI,Author,1,Denmark,Odense University Hospital,,
 Maegdefessel L,Maegdefessel L,Author,1,Germany,Max Planck Institute of Biochemistry,,
@@ -203,7 +206,7 @@ Makhmut A,Makhmut A,Author,4,Germany,Max-Delbrück-Center for Molecular Medicine
 Malm J,Malm J,Author,1,Sweden,Lund University,,
 Manczinger M,Manczinger M,Author,1,Denmark,Eötvös Loránd Research Network,,
 Manickavel P,Manickavel P,Author,1,Canada,Western University,,
-Mann M,Mann M,Author,23,Germany,Max Planck Institute of Biochemistry,,
+Mann M,Mann M,Author,24,Germany,Max Planck Institute of Biochemistry,,
 Mann SP,Mann SP,Author,1,Denmark,University of Copenhagen,,
 Manning Fox JE,Manning Fox JE,Author,1,Canada,University of Alberta,,
 Mardamshina M,Mardamshina M,Author,1,United States,Stanford University,,
@@ -212,7 +215,7 @@ Martinez Casals A,Martinez Casals A,Author,1,United States,Stanford University,,
 Mau-Sørensen M,Mau-Sørensen M,Author,1,Denmark,Resolute Bio,,
 Meissner F,Meissner F,Author,1,Unknown,Unknown,,
 Mendoza R,Mendoza R,Author,1,United States,The University of Chicago,,
-Metousis A,Metousis A,Author,10,Germany,Max Planck Institute of Biochemistry,,
+Metousis A,Metousis A,Author,11,Germany,Max Planck Institute of Biochemistry,,
 Meyer L,Meyer L,Author,1,Unknown,Unknown,,
 Miczán V,Miczán V,Author,1,Denmark,Eötvös Loránd Research Network,,
 Migh E,Migh E,Author,2,Denmark,Eötvös Loránd Research Network,,
@@ -226,6 +229,7 @@ Moreira J,Moreira J,Author,1,Denmark,University of Copenhagen,,
 Moshkov N,Moshkov N,Author,1,Denmark,Eötvös Loránd Research Network,,
 Motyer A,Motyer A,Author,1,Unknown,Unknown,,
 Mund A,Mund A,Author,13,Denmark,University of Copenhagen,,
+Murray P,Murray P,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Murray PJ,Murray PJ,Author,2,Germany,Max Planck Institute of Biochemistry,,
 Mädler SC,Mädler SC,Author,3,Germany,Max Planck Institute of Biochemistry,,
 Müller DN,Müller DN,Author,1,Germany,Germany; DZHK (German Center for Cardiovascular Research),,
@@ -237,11 +241,12 @@ Nimo J,Nimo J,Author,4,Germany,Max-Delbrück-Center for Molecular Medicine in th
 Ning X,Ning X,Author,1,China,Jiangnan University,,
 Nonn O,Nonn O,Author,1,Germany,BIH Biomedical Innovation Academy,,
 Nordbeck M,Nordbeck M,Author,1,Germany,University Hospital Heidelberg and Heidelberg University,,
+Nordmann T,Nordmann T,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Nordmann TM,Nordmann TM,Author,7,Germany,Max Planck Institute of Biochemistry,,
 Novak A,Novak A,Author,1,Germany,University Hospital Essen,,
 Németh IB,Németh IB,Author,1,Sweden,University of Szeged,,
 Obermayer-Pietsch B,Obermayer-Pietsch B,Author,1,Austria,Medical University of Graz,,
-Obermayr E,Obermayr E,Author,1,Germany,Max Planck Institute of Biochemistry,,
+Obermayr E,Obermayr E,Author,2,Austria,Medical University of Vienna,,
 Oeller M,Oeller M,Author,4,Germany,Max Planck Institute of Biochemistry,,
 Oldenburg L,Oldenburg L,Author,1,Denmark,Resolute Bio,,
 Oliinyk D,Oliinyk D,Author,3,Germany,Max Planck Institute of Biochemistry,,
@@ -274,6 +279,7 @@ Rajasekhar P,Rajasekhar P,Author,1,Unknown,Unknown,,
 Rajewsky N,Rajewsky N,Author,1,Germany,corporate member of Freie Universität Berlin and Humboldt-Universität zu Berlin,,
 Raman I,Raman I,Author,1,Unknown,Unknown,,
 Rauch S,Rauch S,Author,1,United States,The University of Chicago,,
+Reichart D,Reichart D,Author,2,Germany,LMU University Hospital,,
 Remmert K,Remmert K,Author,1,United States,National Cancer Institute,,
 Ressler M,Ressler M,Author,1,Austria,FH Joanneum University of Applied Sciences,,
 Restivo G,Restivo G,Author,1,Switzerland,University of Zurich,,
@@ -285,7 +291,7 @@ Rodriguez EH,Rodriguez EH,Author,2,Germany,Department of Proteomics and Signal T
 Rosenbaek LK,Rosenbaek LK,Author,1,Denmark,Aarhus University,,
 Rosenberger F,Rosenberger F,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Rosenberger FA,Rosenberger FA,Author,11,Germany,Max Planck Institute of Biochemistry,,
-Rossini S,Rossini S,Author,1,Germany,Max Planck Institute of Biochemistry,,
+Rossini S,Rossini S,Author,2,Germany,Max Planck Institute of Biochemistry,,
 Ruf V,Ruf V,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Sachs N,Sachs N,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Saez-Rodriguez J,Saez-Rodriguez J,Author,1,Germany,University Hospital Heidelberg and Heidelberg University,,
@@ -301,7 +307,7 @@ Schmacke NA,Schmacke NA,Author,2,Germany,Max Planck Institute of Biochemistry,,
 Schmitt WD,Schmitt WD,Author,1,Germany,Institute of Pathology,,
 Schoffer K,Schoffer K,Author,1,Australia,Walter and Eliza Hall Institute of Medical Research,,
 Schunkert H,Schunkert H,Author,1,Germany,Max Planck Institute of Biochemistry,,
-Schweizer L,Schweizer L,Author,8,Denmark,Resolute Bio,,
+Schweizer L,Schweizer L,Author,9,Germany,Max Planck Institute of Biochemistry,,
 Schöffski P,Schöffski P,Author,1,Unknown,Unknown,,
 Schüle A,Schüle A,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Selvanesan BC,Selvanesan BC,Author,1,Denmark,The University of Texas MD Anderson Cancer Center,,
@@ -311,7 +317,7 @@ Shan B,Shan B,Author,1,Canada,Bioinformatics Solutions Inc.,,
 Shen C,Shen C,Author,1,Australia,Walter and Eliza Hall Institute of Medical Research,,
 Shevchuk O,Shevchuk O,Author,1,Germany,University Hospital Essen,,
 Shimizu A,Shimizu A,Author,1,United States,The University of Chicago,,
-Shulman Z,Shulman Z,Author,1,Germany,Max Planck Institute of Biochemistry,,
+Shulman Z,Shulman Z,Author,2,Israel,Weizmann Institute of Science,,
 Sicklinger F,Sicklinger F,Author,1,Germany,University Hospital Heidelberg,,
 Siemes D,Siemes D,Author,1,Germany,University Hospital Essen,,
 Silke J,Silke J,Author,1,Australia,Walter and Eliza Hall Institute of Medical Research,,
@@ -327,7 +333,7 @@ Stadler PC,Stadler PC,Author,2,Germany,University Hospital,,
 Stadler R,Stadler R,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Steenholdt C,Steenholdt C,Author,1,Denmark,University of Southern Denmark,,
 Steger M,Steger M,Author,1,Germany,Max Planck Institute of Biochemistry,,
-Steigenberger B,Steigenberger B,Author,1,Germany,Max Planck Institute of Biochemistry,,
+Steigenberger B,Steigenberger B,Author,2,Germany,Max Planck Institute of Biochemistry,,
 Steigerwald S,Steigerwald S,Author,4,Germany,Max Planck Institute of Biochemistry,,
 Strauss MT,Strauss MT,Author,6,Denmark,Resolute Bio,,
 Strnad P,Strnad P,Author,1,Germany,University Hospital RWTH,,
@@ -378,6 +384,7 @@ Wünnemann F,Wünnemann F,Author,1,Germany,University Hospital Heidelberg and He
 Xiao J,Xiao J,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Xie L,Xie L,Author,1,China,Fudan University,,
 Xu P,Xu P,Author,1,China,Research Unit of Proteomics & Research and Development of New Drug of Chinese Academy of Medical Sciences,,
+Xu T,Xu T,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Xu TT,Xu TT,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Yamada SD,Yamada SD,Author,1,United States,The University of Chicago,,
 Yang J,Yang J,Author,1,China,Beijing Institute of Lifeomics,,
@@ -394,7 +401,7 @@ Zeng WF,Zeng WF,Author,1,Germany,Max Planck Institute of Biochemistry,,
 Zhang F,Zhang F,Author,1,China,Nanjing Medical University,,
 Zhang M,Zhang M,Author,1,China,Tongji University,,
 Zhang P,Zhang P,Author,1,China,The First Affiliated Hospital of Fujian Medical University,,
-Zhang X,Zhang X,Author,1,Germany,Max Planck Institute of Biochemistry,,
+Zhang X,Zhang X,Author,2,Germany,LMU University Hospital,,
 Zhang Y,Zhang Y,Author,1,China,Nanjing Medical University,,
 Zhao Q,Zhao Q,Author,1,China,The Hong Kong Polytechnic University,,
 Zheng X,Zheng X,Author,6,Denmark,Aarhus University,,
@@ -410,19 +417,21 @@ von Feilitzen K,von Feilitzen K,Author,1,Germany,Max Planck Institute of Biochem
 von Kriegsheim A,von Kriegsheim A,Author,1,United Kingdom,University of Edinburgh,,
 von Scheidt M,von Scheidt M,Author,1,Germany,Max Planck Institute of Biochemistry,,
 42440036,"Bioimage analysis in deep visual proteomics: Advancing transparency, reproducibility, and FAIR principles",Paper,,,,2026,2
+43171489,Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival,Paper,,,,2026,0
 42381461,Spatially Resolved Proteomic Cartography Illuminates the Earliest Molecular Programs in Pancreatic Cancer Evolution,Paper,,,,2026,0
 43103408,Maternal smoking in early pregnancy disrupts placental function through syncytiotrophoblast and macrophage dysregulation,Paper,,,,2026,1
 42808946,Spatial Proteomics as a Potential Decision-Support Layer for Early Melanoma: A Narrative Review,Paper,,,,2026,0
 42908276,"Joint 12th Asia Oceania Human Proteome Organization (AOHUPO), 8th Asia Oceania Agricultural Proteomics Organization (AOAPO), 3rd π-HuB Global Summit, 1st π-HuB Industry Conference and 13th China Human Proteome Organization (CNHUPO) Congress Report",Paper,,,,2026,0
 40934911,Deep visual proteomics reveals an in vivo-like phenotype of orthotopically transplanted human colon organoids,Paper,,,,2025,8
 40675342,Novel Insights Into the Progression of α1-Antitrypsin Deficiency-Associated Liver Disease Using Artificial Intelligence-Driven Deep Visual Proteomics,Paper,,,,2025,0
-41629712,Immunofluorescence Imaging-Guided Laser Microdissection for Ultralow Input Spatial Tissue Proteomics,Paper,,,,2026,1
 40360936,Deep Visual Proteomics elucidates α1-antitrypsin deficiency,Paper,,,,2025,0
+41629712,Immunofluorescence Imaging-Guided Laser Microdissection for Ultralow Input Spatial Tissue Proteomics,Paper,,,,2026,1
 42934244,Multiplexed deep visual proteomics resolves spatial heterogeneity and rare endocrine states in human pancreatic islets,Paper,,,,2026,3
 41629719,Artificial Intelligence-Driven Laser Capture Microdissection,Paper,,,,2026,0
-42013410,AI-Powered Deep Visual Proteomics Reveals Critical Molecular Transitions in Pancreatic Cancer Precursors,Paper,,,,2026,8
 40680990,"A perspective on integrating digital pathology, proteomics, clinical data and AI analytics in cancer research",Paper,,,,2025,3
+42013410,AI-Powered Deep Visual Proteomics Reveals Critical Molecular Transitions in Pancreatic Cancer Precursors,Paper,,,,2026,8
 39814024,Deciphering functional tumor-immune crosstalk through highly multiplexed imaging and deep visual proteomics,Paper,,,,2025,44
+PMC13860339,Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival,Paper,,,,2026,0
 42918851,OpenDVP: an experimental and computational framework for community-empowered deep visual proteomics,Paper,,,,2026,3
 41655216,Integrating Spatial Proteogenomics in Cancer Research,Paper,,,,2026,2
 41965357,Deep visual proteomics uncovers nociceptor diversity and pain targets,Paper,,,,2026,2
@@ -453,10 +462,9 @@ PPR1281006,Deep Visual Proteomics links vascular smooth muscle cell phenotypes t
 PPR1376963,"Spatial proteomics identifies a myeloid-dominated, compartmentalized microenvironment and a proliferation-associated prognostic signature in clear cell sarcoma",Paper,,,,2026,0
 PPR1355814,Megakaryocytic proteomic signatures define myeloproliferative neoplasms,Paper,,,,2026,0
 PPR1277341,Cell-type-resolved spatial proteogenomics from matched genome and proteome of the same cells,Paper,,,,2026,1
-PPR1242524,A cell type-resolved proteomic atlas of the human body,Paper,,,,2026,1
-PPR1068194,Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival,Paper,,,,2025,0
+PPR1242524,A cell type-resolved proteomic atlas of the human body,Paper,,,,2026,2
 PPR866889,Deep Visual Proteomics Unveils Precision Medicine Insights in Composite Small Lymphocytic and Classical Hodgkin Lymphoma,Paper,,,,2024,1
-PPR1029109,nanoPhos enables ultra-sensitive and cell-type resolved spatial phosphoproteomics,Paper,,,,2025,6
+PPR1029109,nanoPhos enables ultra-sensitive and cell-type resolved spatial phosphoproteomics,Paper,,,,2025,7
 PPR1002479,A Morpho-Proteomic Atlas of Mitosis at Sub-Minute Resolution,Paper,,,,2025,1
 PPR1100736,Unravelling drug-resistant proteotypes through phenotype-resolved proteomics of single-cell derived colonies,Paper,,,,2025,0
 PPR669390,"SPARCS, a platform for genome-scale CRISPR screening for spatial cellular phenotypes",Paper,,,,2023,8

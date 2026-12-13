@@ -95,12 +95,6 @@ PMID,Keyword,Source
 41629719,Workflow,MeSH Term
 41629719,Laser Capture Microdissection,MeSH Term
 41629719,Intelligent Systems,MeSH Term
-42013410,Humans,MeSH Term
-42013410,"Carcinoma, Pancreatic Ductal",MeSH Term
-42013410,Pancreatic Neoplasms,MeSH Term
-42013410,Proteomics,MeSH Term
-42013410,Metabolic Reprogramming,MeSH Term
-42013410,Intelligent Systems,MeSH Term
 40680990,Melanoma,Author Keyword
 40680990,Proteomics,Author Keyword
 40680990,AI,Author Keyword
@@ -120,6 +114,12 @@ PMID,Keyword,Source
 40680990,Tumor Microenvironment,MeSH Term
 40680990,"Biomarkers, Tumor",MeSH Term
 40680990,Precision Medicine,MeSH Term
+42013410,Humans,MeSH Term
+42013410,"Carcinoma, Pancreatic Ductal",MeSH Term
+42013410,Pancreatic Neoplasms,MeSH Term
+42013410,Proteomics,MeSH Term
+42013410,Metabolic Reprogramming,MeSH Term
+42013410,Intelligent Systems,MeSH Term
 39814024,Cancer,Author Keyword
 39814024,Mass spectrometry,Author Keyword
 39814024,Immunotherapy,Author Keyword
