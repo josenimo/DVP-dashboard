@@ -18,11 +18,6 @@ PMID,Keyword,Source
 42381461,Humans,MeSH Term
 42381461,Pancreatic Neoplasms,MeSH Term
 42381461,Proteomics,MeSH Term
-43103408,Development,Author Keyword
-43103408,Placenta,Author Keyword
-43103408,Pregnancy,Author Keyword
-43103408,Smoking,Author Keyword
-43103408,Fetal growth restriction,Author Keyword
 42808946,Spatial Proteomics,Author Keyword
 42808946,Patient Risk Stratification,Author Keyword
 42808946,Single Cell Technologies,Author Keyword
@@ -44,6 +39,21 @@ PMID,Keyword,Source
 42908276,Asia,MeSH Term
 42908276,China,MeSH Term
 42908276,Oceania,MeSH Term
+43103408,Development,Author Keyword
+43103408,Placenta,Author Keyword
+43103408,Pregnancy,Author Keyword
+43103408,Smoking,Author Keyword
+43103408,Fetal growth restriction,Author Keyword
+43103408,Macrophages,MeSH Term
+43103408,Trophoblasts,MeSH Term
+43103408,Placenta,MeSH Term
+43103408,Humans,MeSH Term
+43103408,Fetal Growth Retardation,MeSH Term
+43103408,Smoking,MeSH Term
+43103408,Fetal Development,MeSH Term
+43103408,Pregnancy,MeSH Term
+43103408,Placentation,MeSH Term
+43103408,Female,MeSH Term
 40934911,Colon,Author Keyword
 40934911,Mass spectrometry,Author Keyword
 40934911,Proteomics,Author Keyword
@@ -78,6 +88,19 @@ PMID,Keyword,Source
 42934244,Proteomics,MeSH Term
 42934244,"Image Processing, Computer-Assisted",MeSH Term
 42934244,Mass Spectrometry,MeSH Term
+43171489,"Cell Line, Tumor",MeSH Term
+43171489,Animals,MeSH Term
+43171489,Humans,MeSH Term
+43171489,Ovarian Neoplasms,MeSH Term
+43171489,Tryptophan,MeSH Term
+43171489,Proteomics,MeSH Term
+43171489,Signal Transduction,MeSH Term
+43171489,Cell Survival,MeSH Term
+43171489,Female,MeSH Term
+43171489,"Indoleamine-Pyrrole 2,3,-Dioxygenase",MeSH Term
+43171489,Interferon-gamma,MeSH Term
+43171489,Protein Serine-Threonine Kinases,MeSH Term
+43171489,Integrated Stress Response,MeSH Term
 41629719,Artificial intelligence,Author Keyword
 41629719,Formalin-fixed Paraffin-embedded,Author Keyword
 41629719,laser capture microdissection,Author Keyword
@@ -95,6 +118,12 @@ PMID,Keyword,Source
 41629719,Workflow,MeSH Term
 41629719,Laser Capture Microdissection,MeSH Term
 41629719,Intelligent Systems,MeSH Term
+42013410,Humans,MeSH Term
+42013410,"Carcinoma, Pancreatic Ductal",MeSH Term
+42013410,Pancreatic Neoplasms,MeSH Term
+42013410,Proteomics,MeSH Term
+42013410,Metabolic Reprogramming,MeSH Term
+42013410,Intelligent Systems,MeSH Term
 40680990,Melanoma,Author Keyword
 40680990,Proteomics,Author Keyword
 40680990,AI,Author Keyword
@@ -114,12 +143,6 @@ PMID,Keyword,Source
 40680990,Tumor Microenvironment,MeSH Term
 40680990,"Biomarkers, Tumor",MeSH Term
 40680990,Precision Medicine,MeSH Term
-42013410,Humans,MeSH Term
-42013410,"Carcinoma, Pancreatic Ductal",MeSH Term
-42013410,Pancreatic Neoplasms,MeSH Term
-42013410,Proteomics,MeSH Term
-42013410,Metabolic Reprogramming,MeSH Term
-42013410,Intelligent Systems,MeSH Term
 39814024,Cancer,Author Keyword
 39814024,Mass spectrometry,Author Keyword
 39814024,Immunotherapy,Author Keyword
@@ -293,8 +316,8 @@ PMID,Keyword,Source
 37683827,Laser Microdissection,Author Keyword
 37683827,Antigen Retrieval,Author Keyword
 37683827,Spatial Proteomics,Author Keyword
-37683827,Deep Visual Proteomics,Author Keyword
 37683827,Membrane Slides,Author Keyword
+37683827,Deep Visual Proteomics,Author Keyword
 37683827,Humans,MeSH Term
 37683827,Glass,MeSH Term
 37683827,Fluorescent Antibody Technique,MeSH Term

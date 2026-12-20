@@ -44,9 +44,19 @@
       <data key="d0">Alcazar I</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">United States</data>
       <data key="d5">University of Chicago Medicine</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="Aletaha M">
+      <data key="d0">Aletaha M</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">Unknown</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -234,7 +244,7 @@
       <data key="d0">Bilecz A</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">United States</data>
       <data key="d5">University of Chicago Medicine</data>
       <data key="d6">0</data>
@@ -514,7 +524,7 @@
       <data key="d0">Coscia F</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">12</data>
+      <data key="d3">13</data>
       <data key="d4">Germany</data>
       <data key="d5">Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC)</data>
       <data key="d6">0</data>
@@ -684,7 +694,7 @@
       <data key="d0">Duteil C</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">Germany</data>
       <data key="d5">Max Planck Institute of Biochemistry</data>
       <data key="d6">0</data>
@@ -864,7 +874,7 @@
       <data key="d0">Fritzsche S</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">5</data>
+      <data key="d3">6</data>
       <data key="d4">Germany</data>
       <data key="d5">Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC)</data>
       <data key="d6">0</data>
@@ -917,6 +927,26 @@
       <data key="d3">1</data>
       <data key="d4">Austria</data>
       <data key="d5">Medical University of Graz</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="Ghaffari-Nazari H">
+      <data key="d0">Ghaffari-Nazari H</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">Unknown</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="Ghavami M">
+      <data key="d0">Ghavami M</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">Unknown</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -977,6 +1007,16 @@
       <data key="d3">1</data>
       <data key="d4">Singapore</data>
       <data key="d5">Institute of Molecular and Cell Biology (IMCB)</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="Gomez-Cardona E">
+      <data key="d0">Gomez-Cardona E</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">Unknown</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -1504,7 +1544,7 @@
       <data key="d0">Kainacher L</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">Germany</data>
       <data key="d5">Max Planck Institute of Biochemistry</data>
       <data key="d6">0</data>
@@ -1574,7 +1614,7 @@
       <data key="d0">Klauschen F</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">3</data>
       <data key="d4">Germany</data>
       <data key="d5">Ludwig Maximilians University Hospital Munich</data>
       <data key="d6">0</data>
@@ -1750,6 +1790,16 @@
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
+    <node id="Lange PF">
+      <data key="d0">Lange PF</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">Unknown</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
     <node id="Larsen HL">
       <data key="d0">Larsen HL</data>
       <data key="d1">Author</data>
@@ -1804,7 +1854,7 @@
       <data key="d0">Lengyel E</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">4</data>
+      <data key="d3">3</data>
       <data key="d4">United States</data>
       <data key="d5">University of Chicago Medicine</data>
       <data key="d6">0</data>
@@ -1860,13 +1910,13 @@
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
-    <node id="Lindberg E">
-      <data key="d0">Lindberg E</data>
+    <node id="Lim CJ">
+      <data key="d0">Lim CJ</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
       <data key="d3">1</data>
-      <data key="d4">Germany</data>
-      <data key="d5">LMU University Hospital</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">Unknown</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -1964,7 +2014,7 @@
       <data key="d0">Madden K</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">3</data>
+      <data key="d3">2</data>
       <data key="d4">Germany</data>
       <data key="d5">Max Planck Institute of Biochemistry</data>
       <data key="d6">0</data>
@@ -2084,7 +2134,7 @@
       <data key="d0">Mann M</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">24</data>
+      <data key="d3">23</data>
       <data key="d4">Germany</data>
       <data key="d5">Max Planck Institute of Biochemistry</data>
       <data key="d6">0</data>
@@ -2174,7 +2224,7 @@
       <data key="d0">Metousis A</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">11</data>
+      <data key="d3">10</data>
       <data key="d4">Germany</data>
       <data key="d5">Max Planck Institute of Biochemistry</data>
       <data key="d6">0</data>
@@ -2310,16 +2360,6 @@
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
-    <node id="Murray P">
-      <data key="d0">Murray P</data>
-      <data key="d1">Author</data>
-      <data key="d2">0</data>
-      <data key="d3">1</data>
-      <data key="d4">Germany</data>
-      <data key="d5">Max Planck Institute of Biochemistry</data>
-      <data key="d6">0</data>
-      <data key="d7">0</data>
-    </node>
     <node id="Murray PJ">
       <data key="d0">Murray PJ</data>
       <data key="d1">Author</data>
@@ -2370,6 +2410,16 @@
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
+    <node id="Nazri J">
+      <data key="d0">Nazri J</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">Unknown</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
     <node id="Nguyen HH">
       <data key="d0">Nguyen HH</data>
       <data key="d1">Author</data>
@@ -2394,7 +2444,7 @@
       <data key="d0">Nimo J</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">4</data>
+      <data key="d3">5</data>
       <data key="d4">Germany</data>
       <data key="d5">Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC)</data>
       <data key="d6">0</data>
@@ -2427,16 +2477,6 @@
       <data key="d3">1</data>
       <data key="d4">Germany</data>
       <data key="d5">University Hospital Heidelberg and Heidelberg University</data>
-      <data key="d6">0</data>
-      <data key="d7">0</data>
-    </node>
-    <node id="Nordmann T">
-      <data key="d0">Nordmann T</data>
-      <data key="d1">Author</data>
-      <data key="d2">0</data>
-      <data key="d3">1</data>
-      <data key="d4">Germany</data>
-      <data key="d5">Max Planck Institute of Biochemistry</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -2484,7 +2524,7 @@
       <data key="d0">Obermayr E</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">Austria</data>
       <data key="d5">Medical University of Vienna</data>
       <data key="d6">0</data>
@@ -2814,9 +2854,19 @@
       <data key="d0">Reichart D</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">Germany</data>
       <data key="d5">LMU University Hospital</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="Reid GSD">
+      <data key="d0">Reid GSD</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">Unknown</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -2934,7 +2984,7 @@
       <data key="d0">Rossini S</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">Germany</data>
       <data key="d5">Max Planck Institute of Biochemistry</data>
       <data key="d6">0</data>
@@ -2947,6 +2997,16 @@
       <data key="d3">1</data>
       <data key="d4">Germany</data>
       <data key="d5">Max Planck Institute of Biochemistry</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="Ruff L">
+      <data key="d0">Ruff L</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Germany</data>
+      <data key="d5">Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC)</data>
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
@@ -3014,7 +3074,7 @@
       <data key="d0">Schallenberg S</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">4</data>
+      <data key="d3">5</data>
       <data key="d4">Germany</data>
       <data key="d5">Partner Site Berlin</data>
       <data key="d6">0</data>
@@ -3094,7 +3154,7 @@
       <data key="d0">Schweizer L</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">9</data>
+      <data key="d3">8</data>
       <data key="d4">Germany</data>
       <data key="d5">Max Planck Institute of Biochemistry</data>
       <data key="d6">0</data>
@@ -3150,6 +3210,16 @@
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
+    <node id="Sextro M">
+      <data key="d0">Sextro M</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Germany</data>
+      <data key="d5">Max-Delbrück-Center for Molecular Medicine in the Helmholtz Association (MDC)</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
     <node id="Shan B">
       <data key="d0">Shan B</data>
       <data key="d1">Author</data>
@@ -3194,7 +3264,7 @@
       <data key="d0">Shulman Z</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">Israel</data>
       <data key="d5">Weizmann Institute of Science</data>
       <data key="d6">0</data>
@@ -3354,7 +3424,7 @@
       <data key="d0">Steigenberger B</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">Germany</data>
       <data key="d5">Max Planck Institute of Biochemistry</data>
       <data key="d6">0</data>
@@ -3860,16 +3930,6 @@
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
-    <node id="Xu T">
-      <data key="d0">Xu T</data>
-      <data key="d1">Author</data>
-      <data key="d2">0</data>
-      <data key="d3">1</data>
-      <data key="d4">Germany</data>
-      <data key="d5">Max Planck Institute of Biochemistry</data>
-      <data key="d6">0</data>
-      <data key="d7">0</data>
-    </node>
     <node id="Xu TT">
       <data key="d0">Xu TT</data>
       <data key="d1">Author</data>
@@ -4034,7 +4094,7 @@
       <data key="d0">Zhang X</data>
       <data key="d1">Author</data>
       <data key="d2">0</data>
-      <data key="d3">2</data>
+      <data key="d3">1</data>
       <data key="d4">Germany</data>
       <data key="d5">LMU University Hospital</data>
       <data key="d6">0</data>
@@ -4130,6 +4190,16 @@
       <data key="d6">0</data>
       <data key="d7">0</data>
     </node>
+    <node id="de Souza BR">
+      <data key="d0">de Souza BR</data>
+      <data key="d1">Author</data>
+      <data key="d2">0</data>
+      <data key="d3">1</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">Unknown</data>
+      <data key="d6">0</data>
+      <data key="d7">0</data>
+    </node>
     <node id="de Souza N">
       <data key="d0">de Souza N</data>
       <data key="d1">Author</data>
@@ -4190,16 +4260,6 @@
       <data key="d6">2026</data>
       <data key="d7">2</data>
     </node>
-    <node id="43171489">
-      <data key="d0">Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival</data>
-      <data key="d1">Paper</data>
-      <data key="d2">1</data>
-      <data key="d3">0</data>
-      <data key="d4" />
-      <data key="d5" />
-      <data key="d6">2026</data>
-      <data key="d7">0</data>
-    </node>
     <node id="42381461">
       <data key="d0">Spatially Resolved Proteomic Cartography Illuminates the Earliest Molecular Programs in Pancreatic Cancer Evolution</data>
       <data key="d1">Paper</data>
@@ -4209,16 +4269,6 @@
       <data key="d5" />
       <data key="d6">2026</data>
       <data key="d7">0</data>
-    </node>
-    <node id="43103408">
-      <data key="d0">Maternal smoking in early pregnancy disrupts placental function through syncytiotrophoblast and macrophage dysregulation</data>
-      <data key="d1">Paper</data>
-      <data key="d2">1</data>
-      <data key="d3">0</data>
-      <data key="d4" />
-      <data key="d5" />
-      <data key="d6">2026</data>
-      <data key="d7">1</data>
     </node>
     <node id="42808946">
       <data key="d0">Spatial Proteomics as a Potential Decision-Support Layer for Early Melanoma: A Narrative Review</data>
@@ -4239,6 +4289,16 @@
       <data key="d5" />
       <data key="d6">2026</data>
       <data key="d7">0</data>
+    </node>
+    <node id="43103408">
+      <data key="d0">Maternal smoking in early pregnancy disrupts placental function through syncytiotrophoblast and macrophage dysregulation</data>
+      <data key="d1">Paper</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+      <data key="d4" />
+      <data key="d5" />
+      <data key="d6">2026</data>
+      <data key="d7">1</data>
     </node>
     <node id="40934911">
       <data key="d0">Deep visual proteomics reveals an in vivo-like phenotype of orthotopically transplanted human colon organoids</data>
@@ -4290,6 +4350,16 @@
       <data key="d6">2026</data>
       <data key="d7">3</data>
     </node>
+    <node id="43171489">
+      <data key="d0">Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival</data>
+      <data key="d1">Paper</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+      <data key="d4" />
+      <data key="d5" />
+      <data key="d6">2026</data>
+      <data key="d7">0</data>
+    </node>
     <node id="41629719">
       <data key="d0">Artificial Intelligence-Driven Laser Capture Microdissection</data>
       <data key="d1">Paper</data>
@@ -4299,16 +4369,6 @@
       <data key="d5" />
       <data key="d6">2026</data>
       <data key="d7">0</data>
-    </node>
-    <node id="40680990">
-      <data key="d0">A perspective on integrating digital pathology, proteomics, clinical data and AI analytics in cancer research</data>
-      <data key="d1">Paper</data>
-      <data key="d2">1</data>
-      <data key="d3">0</data>
-      <data key="d4" />
-      <data key="d5" />
-      <data key="d6">2025</data>
-      <data key="d7">3</data>
     </node>
     <node id="42013410">
       <data key="d0">AI-Powered Deep Visual Proteomics Reveals Critical Molecular Transitions in Pancreatic Cancer Precursors</data>
@@ -4320,6 +4380,16 @@
       <data key="d6">2026</data>
       <data key="d7">8</data>
     </node>
+    <node id="40680990">
+      <data key="d0">A perspective on integrating digital pathology, proteomics, clinical data and AI analytics in cancer research</data>
+      <data key="d1">Paper</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+      <data key="d4" />
+      <data key="d5" />
+      <data key="d6">2025</data>
+      <data key="d7">3</data>
+    </node>
     <node id="39814024">
       <data key="d0">Deciphering functional tumor-immune crosstalk through highly multiplexed imaging and deep visual proteomics</data>
       <data key="d1">Paper</data>
@@ -4329,16 +4399,6 @@
       <data key="d5" />
       <data key="d6">2025</data>
       <data key="d7">44</data>
-    </node>
-    <node id="PMC13860339">
-      <data key="d0">Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival</data>
-      <data key="d1">Paper</data>
-      <data key="d2">1</data>
-      <data key="d3">0</data>
-      <data key="d4" />
-      <data key="d5" />
-      <data key="d6">2026</data>
-      <data key="d7">0</data>
     </node>
     <node id="42918851">
       <data key="d0">OpenDVP: an experimental and computational framework for community-empowered deep visual proteomics</data>
@@ -4418,7 +4478,7 @@
       <data key="d4" />
       <data key="d5" />
       <data key="d6">2025</data>
-      <data key="d7">19</data>
+      <data key="d7">20</data>
     </node>
     <node id="40240610">
       <data key="d0">Deep Visual Proteomics maps proteotoxicity in a genetic liver disease</data>
@@ -4428,7 +4488,7 @@
       <data key="d4" />
       <data key="d5" />
       <data key="d6">2025</data>
-      <data key="d7">56</data>
+      <data key="d7">68</data>
     </node>
     <node id="41721135">
       <data key="d0">Single-cell spatial proteomics maps human liver zonation patterns and their vulnerability to disruption in tissue architecture</data>
@@ -4478,7 +4538,7 @@
       <data key="d4" />
       <data key="d5" />
       <data key="d6">2025</data>
-      <data key="d7">32</data>
+      <data key="d7">33</data>
     </node>
     <node id="37683827">
       <data key="d0">A Standardized and Reproducible Workflow for Membrane Glass Slides in Routine Histology and Spatial Proteomics</data>
@@ -4488,7 +4548,7 @@
       <data key="d4" />
       <data key="d5" />
       <data key="d6">2023</data>
-      <data key="d7">12</data>
+      <data key="d7">16</data>
     </node>
     <node id="41418981">
       <data key="d0">An Ultrasensitive Spatial Tissue Proteomics Workflow Exceeding 100 Proteomes Per Day</data>
@@ -4548,7 +4608,7 @@
       <data key="d4" />
       <data key="d5" />
       <data key="d6">2022</data>
-      <data key="d7">557</data>
+      <data key="d7">574</data>
     </node>
     <node id="41044418">
       <data key="d0">Spatial multiomics of acute myocardial infarction reveals immune cell infiltration through the endocardium</data>
@@ -4569,6 +4629,16 @@
       <data key="d5" />
       <data key="d6">2026</data>
       <data key="d7">6</data>
+    </node>
+    <node id="PPR1395858">
+      <data key="d0">Multiplex imaging-guided deep visual proteomics at cohort scale</data>
+      <data key="d1">Paper</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+      <data key="d4" />
+      <data key="d5" />
+      <data key="d6">2026</data>
+      <data key="d7">0</data>
     </node>
     <node id="PPR1359019">
       <data key="d0">Aggregate Deep Visual Proteomics reveals selective organization of α-synuclein inclusions</data>
@@ -4602,6 +4672,16 @@
     </node>
     <node id="PPR1281006">
       <data key="d0">Deep Visual Proteomics links vascular smooth muscle cell phenotypes to atherosclerotic plaque stability</data>
+      <data key="d1">Paper</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+      <data key="d4" />
+      <data key="d5" />
+      <data key="d6">2026</data>
+      <data key="d7">0</data>
+    </node>
+    <node id="PPR1392465">
+      <data key="d0">ROI Protein Browser: from tissue regions of interest to publication-ready spatial omics figures</data>
       <data key="d1">Paper</data>
       <data key="d2">1</data>
       <data key="d3">0</data>
@@ -4712,7 +4792,7 @@
     <edge source="Alcazar I" target="43171489">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Alcazar I" target="PMC13860339">
+    <edge source="Aletaha M" target="PPR1392465">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Ammar C" target="37783884">
@@ -4779,9 +4859,6 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Bilecz A" target="43171489">
-      <data key="d8">Author-Paper</data>
-    </edge>
-    <edge source="Bilecz A" target="PMC13860339">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Bilecz AJ" target="40578359">
@@ -4874,6 +4951,9 @@
     <edge source="Clement DL" target="40934911">
       <data key="d8">Author-Paper</data>
     </edge>
+    <edge source="Coscia F" target="PPR1395858">
+      <data key="d8">Author-Paper</data>
+    </edge>
     <edge source="Coscia F" target="43103408">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -4964,9 +5044,6 @@
     <edge source="Duteil C" target="43171489">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Duteil C" target="PMC13860339">
-      <data key="d8">Author-Paper</data>
-    </edge>
     <edge source="Dyring-Andersen B" target="35590073">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -5018,6 +5095,9 @@
     <edge source="Frey N" target="41044418">
       <data key="d8">Author-Paper</data>
     </edge>
+    <edge source="Fritzsche S" target="PPR1395858">
+      <data key="d8">Author-Paper</data>
+    </edge>
     <edge source="Fritzsche S" target="41629712">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -5048,6 +5128,12 @@
     <edge source="Gauster M" target="43103408">
       <data key="d8">Author-Paper</data>
     </edge>
+    <edge source="Ghaffari-Nazari H" target="PPR1392465">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="Ghavami M" target="PPR1392465">
+      <data key="d8">Author-Paper</data>
+    </edge>
     <edge source="Gianni LF" target="PPR1355814">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -5067,6 +5153,9 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Goh D" target="41655216">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="Gomez-Cardona E" target="PPR1392465">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Gong T" target="39415009">
@@ -5261,9 +5350,6 @@
     <edge source="Kainacher L" target="43171489">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Kainacher L" target="PMC13860339">
-      <data key="d8">Author-Paper</data>
-    </edge>
     <edge source="Kaptás F" target="PPR1002479">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -5280,6 +5366,9 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Kjærgaard J" target="PPR1029109">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="Klauschen F" target="PPR1395858">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Klauschen F" target="42918851">
@@ -5351,6 +5440,9 @@
     <edge source="König J" target="37909047">
       <data key="d8">Author-Paper</data>
     </edge>
+    <edge source="Lange PF" target="PPR1392465">
+      <data key="d8">Author-Paper</data>
+    </edge>
     <edge source="Larsen HL" target="40934911">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -5367,9 +5459,6 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Lengyel E" target="43171489">
-      <data key="d8">Author-Paper</data>
-    </edge>
-    <edge source="Lengyel E" target="PMC13860339">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Lengyel E" target="40578359">
@@ -5399,7 +5488,7 @@
     <edge source="Li Y" target="40578359">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Lindberg E" target="PMC13860339">
+    <edge source="Lim CJ" target="PPR1392465">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Lindberg EL" target="43171489">
@@ -5439,9 +5528,6 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Madden K" target="PPR1359019">
-      <data key="d8">Author-Paper</data>
-    </edge>
-    <edge source="Madden K" target="PMC13860339">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Madden K" target="37783884">
@@ -5495,9 +5581,6 @@
     <edge source="Mann M" target="PPR1281006">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Mann M" target="43171489">
-      <data key="d8">Author-Paper</data>
-    </edge>
     <edge source="Mann M" target="PPR1277341">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -5510,10 +5593,10 @@
     <edge source="Mann M" target="42934244">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Mann M" target="39814024">
+    <edge source="Mann M" target="43171489">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Mann M" target="PMC13860339">
+    <edge source="Mann M" target="39814024">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Mann M" target="40578359">
@@ -5591,13 +5674,10 @@
     <edge source="Metousis A" target="PPR1281006">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Metousis A" target="43171489">
-      <data key="d8">Author-Paper</data>
-    </edge>
     <edge source="Metousis A" target="PPR1242524">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Metousis A" target="PMC13860339">
+    <edge source="Metousis A" target="43171489">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Metousis A" target="40578359">
@@ -5699,9 +5779,6 @@
     <edge source="Mund A" target="35590073">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Murray P" target="PMC13860339">
-      <data key="d8">Author-Paper</data>
-    </edge>
     <edge source="Murray PJ" target="43171489">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -5726,10 +5803,16 @@
     <edge source="Naimy S" target="35590073">
       <data key="d8">Author-Paper</data>
     </edge>
+    <edge source="Nazri J" target="PPR1392465">
+      <data key="d8">Author-Paper</data>
+    </edge>
     <edge source="Nguyen HH" target="39415009">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Nielsen OH" target="40934911">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="Nimo J" target="PPR1395858">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Nimo J" target="43103408">
@@ -5753,13 +5836,10 @@
     <edge source="Nordbeck M" target="41044418">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Nordmann T" target="PMC13860339">
+    <edge source="Nordmann TM" target="PPR1277341">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Nordmann TM" target="43171489">
-      <data key="d8">Author-Paper</data>
-    </edge>
-    <edge source="Nordmann TM" target="PPR1277341">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Nordmann TM" target="40578359">
@@ -5787,9 +5867,6 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Obermayr E" target="43171489">
-      <data key="d8">Author-Paper</data>
-    </edge>
-    <edge source="Obermayr E" target="PMC13860339">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Oeller M" target="PPR1359019">
@@ -5921,7 +5998,7 @@
     <edge source="Reichart D" target="43171489">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Reichart D" target="PMC13860339">
+    <edge source="Reid GSD" target="PPR1392465">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Remmert K" target="41721135">
@@ -6005,10 +6082,10 @@
     <edge source="Rossini S" target="43171489">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Rossini S" target="PMC13860339">
+    <edge source="Ruf V" target="PPR1359019">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Ruf V" target="PPR1359019">
+    <edge source="Ruff L" target="PPR1395858">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Sachs N" target="PPR1281006">
@@ -6027,6 +6104,9 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Satoh TK" target="39415009">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="Schallenberg S" target="PPR1395858">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Schallenberg S" target="42918851">
@@ -6071,9 +6151,6 @@
     <edge source="Schweizer L" target="42013410">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Schweizer L" target="PMC13860339">
-      <data key="d8">Author-Paper</data>
-    </edge>
     <edge source="Schweizer L" target="40578359">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -6107,6 +6184,9 @@
     <edge source="Seth A" target="38513891">
       <data key="d8">Author-Paper</data>
     </edge>
+    <edge source="Sextro M" target="PPR1395858">
+      <data key="d8">Author-Paper</data>
+    </edge>
     <edge source="Shan B" target="42908276">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -6120,9 +6200,6 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Shulman Z" target="43171489">
-      <data key="d8">Author-Paper</data>
-    </edge>
-    <edge source="Shulman Z" target="PMC13860339">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Sicklinger F" target="41044418">
@@ -6180,9 +6257,6 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Steigenberger B" target="43171489">
-      <data key="d8">Author-Paper</data>
-    </edge>
-    <edge source="Steigenberger B" target="PMC13860339">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Steigerwald S" target="40934911">
@@ -6419,9 +6493,6 @@
     <edge source="Xu P" target="42908276">
       <data key="d8">Author-Paper</data>
     </edge>
-    <edge source="Xu T" target="PMC13860339">
-      <data key="d8">Author-Paper</data>
-    </edge>
     <edge source="Xu TT" target="43171489">
       <data key="d8">Author-Paper</data>
     </edge>
@@ -6471,9 +6542,6 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Zhang X" target="43171489">
-      <data key="d8">Author-Paper</data>
-    </edge>
-    <edge source="Zhang X" target="PMC13860339">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Zhang Y" target="41655216">
@@ -6528,6 +6596,9 @@
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="Zwiebel M" target="39415009">
+      <data key="d8">Author-Paper</data>
+    </edge>
+    <edge source="de Souza BR" target="PPR1392465">
       <data key="d8">Author-Paper</data>
     </edge>
     <edge source="de Souza N" target="PPR1376963">
